@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <linearGradient id="bandTop" x1="58" y1="62" x2="196" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#DCE3EE"/>
+      <stop offset="100%" stop-color="#9BA8BE"/>
+    </linearGradient>
+    <linearGradient id="bandBot" x1="198" y1="194" x2="60" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#DCE3EE"/>
+      <stop offset="100%" stop-color="#9BA8BE"/>
+    </linearGradient>
+    <linearGradient id="foldL" x1="64" y1="128" x2="120" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="foldR" x1="192" y1="128" x2="136" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gemTL" x1="128" y1="115" x2="115" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="gemTR" x1="128" y1="115" x2="141" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="gemBL" x1="128" y1="141" x2="115" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="gemBR" x1="128" y1="141" x2="141" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="url(#bg)"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="51.5" stroke="#334155" stroke-opacity="0.35"/>
+  <path d="M58 134 L94 114 L123 130 L98 148 Q88 153 80 148 Z" fill="url(#foldL)"/>
+  <path d="M198 122 L162 142 L133 126 L158 108 Q168 103 176 108 Z" fill="url(#foldR)"/>
+  <path d="M58 134 L58 108 Q58 92 72 84 L154 44 Q166 38 179 44 L198 55 L82 121 L58 134 Z" fill="url(#bandTop)"/>
+  <path d="M198 122 L198 148 Q198 164 184 172 L102 212 Q90 218 77 212 L58 201 L174 135 L198 122 Z" fill="url(#bandBot)"/>
+  <circle cx="128" cy="128" r="24" fill="url(#coreGlow)"/>
+  <polygon points="128,113 114,128 128,128" fill="url(#gemTL)"/>
+  <polygon points="128,113 142,128 128,128" fill="url(#gemTR)"/>
+  <polygon points="128,143 114,128 128,128" fill="url(#gemBL)"/>
+  <polygon points="128,143 142,128 128,128" fill="url(#gemBR)"/>
+</svg>

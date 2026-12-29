@@ -1,0 +1,21 @@
+{
+  "app": "Synapse Studio",
+  "version": "1.2.2",
+  "channel": "github",
+  "repo": "ederalor/synapse-studio",
+  "branch": "main",
+  "releasedAt": "2026-12-29T10:35:00Z",
+  "notes": "Actualizador nativo dentro de la app: aviso automatico, boton Descargar e instalar, respaldo SQLite, refresco de icono y reinicio automatico.",
+  "files": [
+    "server.js",
+    "package.json",
+    "schema_synapse_studio.sql",
+    "INICIAR_APP.ps1",
+    "version.json",
+    "public/index.html",
+    "public/manifest.json",
+    "public/icon.svg",
+    "public/synapse.ico",
+    "public/synapse-logo-512.png"
+  ]
+}
