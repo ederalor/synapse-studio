@@ -1,6 +1,6 @@
 {
   "name": "synapse-studio-local",
-  "version": "1.2.2",
+  "version": "2.11.0",
   "description": "Synapse Studio — Estudio visual de desarrollo de aplicaciones con IA, SQLite nativo y puente AGENTS.md",
   "main": "server.js",
   "scripts": {
